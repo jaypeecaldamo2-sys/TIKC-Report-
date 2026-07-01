@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TIKC Social Media Analytics Report</title>
+  <style>
+    :root {
+      --black: #080808;
+      --soft-black: #111111;
+      --yellow: #ffd21f;
+      --yellow-dark: #d9a900;
+      --white: #ffffff;
+      --gray: #cfcfcf;
+      --muted: #8f8f8f;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--black);
+      color: var(--white);
+      line-height: 1.6;
+    }
+
+    .wrap {
+      width: min(1120px, 92%);
+      margin: 0 auto;
+    }
+
+    header {
+      padding: 70px 0 50px;
+      background:
+        linear-gradient(135deg, rgba(255, 210, 31, 0.18), transparent 42%),
+        radial-gradient(circle at top right, rgba(255, 210, 31, 0.28), transparent 34%),
+        var(--black);
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .eyebrow {
+      display: inline-block;
+      color: var(--black);
+      background: var(--yellow);
+      font-weight: 800;
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-size: clamp(2.2rem, 5vw, 4.5rem);
+      line-height: 1.05;
+      max-width: 920px;
+      margin-bottom: 18px;
+    }
+
+    .subtitle {
+      color: var(--gray);
+      max-width: 760px;
+      font-size: 1.08rem;
+    }
+
+    section {
+      padding: 54px 0;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+      margin-top: 28px;
+    }
+
+    .card {
+      background: var(--soft-black);
+      border: 1px solid rgba(255,255,255,0.09);
+      border-radius: 18px;
+      padding: 24px;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.24);
+    }
+
+    .metric {
+      font-size: 2.3rem;
+      font-weight: 900;
+      color: var(--yellow);
+      margin-bottom: 6px;
+    }
+
+    .label {
+      color: var(--gray);
+      font-size: 0.94rem;
+    }
+
+    .section-title {
+      font-size: clamp(1.7rem, 3vw, 2.5rem);
+      margin-bottom: 10px;
+    }
+
+    .section-copy {
+      color: var(--gray);
+      max-width: 760px;
+      margin-bottom: 24px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      overflow: hidden;
+      border-radius: 16px;
+      background: var(--soft-black);
+      border: 1px solid rgba(255,255,255,0.08);
+    }
+
+    th {
+      background: var(--yellow);
+      color: var(--black);
+      text-align: left;
+      padding: 16px 14px;
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    td {
+      padding: 15px 14px;
+      border-top: 1px solid rgba(255,255,255,0.08);
+      color: var(--gray);
+    }
+
+    tr.total td {
+      color: var(--white);
+      font-weight: 800;
+      background: rgba(255, 210, 31, 0.08);
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 5px 10px;
+      border-radius: 999px;
+      background: rgba(255, 210, 31, 0.13);
+      color: var(--yellow);
+      border: 1px solid rgba(255, 210, 31, 0.35);
+      font-size: 0.82rem;
+      font-weight: 700;
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 24px;
+      align-items: stretch;
+    }
+
+    .alert {
+      border-left: 6px solid var(--yellow);
+    }
+
+    .list {
+      margin-top: 16px;
+      display: grid;
+      gap: 12px;
+    }
+
+    .list div {
+      padding: 14px 16px;
+      border-radius: 12px;
+      background: rgba(255,255,255,0.04);
+      color: var(--gray);
+    }
+
+    footer {
+      padding: 34px 0;
+      border-top: 1px solid rgba(255,255,255,0.08);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 850px) {
+      .grid, .two-col {
+        grid-template-columns: 1fr;
+      }
+
+      table {
+        display: block;
+        overflow-x: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <span class="eyebrow">Team Integrity Knowledge Center</span>
+      <h1>Social Media Analytics Summary</h1>
+      <p class="subtitle">A clean web version of the analytics report using a black and yellow visual system. This page highlights platform performance, visible totals, and data-quality notes from the uploaded report.</p>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <div class="wrap">
+        <h2 class="section-title">June 15-19, 2026 Overview</h2>
+        <p class="section-copy">The visible report shows activity across Instagram, Facebook, and LinkedIn for the June 15-19 reporting period.</p>
+
+        <div class="grid">
+          <div class="card">
+            <div class="metric">17</div>
+            <div class="label">Total Likes</div>
+          </div>
+          <div class="card">
+            <div class="metric">1</div>
+            <div class="label">Total Comments</div>
+          </div>
+          <div class="card">
+            <div class="metric">2</div>
+            <div class="label">Total Shares/Reposts</div>
+          </div>
+          <div class="card">
+            <div class="metric">0</div>
+            <div class="label">Total Reach</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <h2 class="section-title">Platform Breakdown</h2>
+        <p class="section-copy">This table recreates the readable platform data from the report.</p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Reporting Period</th>
+              <th>Platform</th>
+              <th>Total Likes</th>
+              <th>Total Comments</th>
+              <th>Total Shares/Reposts</th>
+              <th>Total Reach</th>
+              <th>Total Link Taps/Clicks</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>June 15-19</td>
+              <td>Instagram</td>
+              <td>14</td>
+              <td>1</td>
+              <td>2</td>
+              <td>0</td>
+              <td>0</td>
+            </tr>
+            <tr>
+              <td>June 15-19</td>
+              <td>Facebook</td>
+              <td>3</td>
+              <td>0</td>
+              <td>0</td>
+              <td>0</td>
+              <td>0</td>
+            </tr>
+            <tr>
+              <td>June 15-19</td>
+              <td>LinkedIn</td>
+              <td>0</td>
+              <td>0</td>
+              <td>0</td>
+              <td>0</td>
+              <td>0</td>
+            </tr>
+            <tr class="total">
+              <td>June 15-19</td>
+              <td>Grand Total</td>
+              <td>17</td>
+              <td>1</td>
+              <td>2</td>
+              <td>0</td>
+              <td>0</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="card">
+          <h2 class="section-title">Additional Visible Data</h2>
+          <p class="section-copy">The report also shows another set of visible platform numbers below the June 22-26 section.</p>
+
+          <table>
+            <thead>
+              <tr>
+                <th>Platform</th>
+                <th>Likes</th>
+                <th>Comments</th>
+                <th>Shares/Reposts</th>
+                <th>Reach</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Instagram</td>
+                <td>12</td>
+                <td>2</td>
+                <td>0</td>
+                <td>176</td>
+              </tr>
+              <tr>
+                <td>Facebook</td>
+                <td>7</td>
+                <td>0</td>
+                <td>0</td>
+                <td>123</td>
+              </tr>
+              <tr>
+                <td>LinkedIn</td>
+                <td>5</td>
+                <td>0</td>
+                <td>0</td>
+                <td>Not visible</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      Web version created from the uploaded TIKC Social Media Analytics Summary report.
+    </div>
+  </footer>
+</body>
+</html>
